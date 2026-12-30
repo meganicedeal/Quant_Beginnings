@@ -1,5 +1,7 @@
 # Quant Beginnings
 
+Everything I can build around quant development.
+
 Fifteen small Python projects for learning quantitative finance, from the basics of Python to option pricing and portfolio optimization.
 
 The prices and data in the examples are for learning only and are not investment advice.
